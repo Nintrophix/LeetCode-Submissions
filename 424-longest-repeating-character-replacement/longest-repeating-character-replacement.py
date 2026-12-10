@@ -1,19 +1,20 @@
 class Solution:
     def characterReplacement(self, s: str, k: int) -> int:
-        count = {}
+        arr = [0] * 26
         left = 0
         max_freq = 0
-        best = 0
-        for right in range(len(s)):
-            ch = s[right]
-            count[ch]= count.get(ch,0)+1
-            if count[ch] > max_freq:
-                max_freq = count[ch]
-            while (right - left +1) - max_freq > k:
-                count[s[left]] -= 1
+        ord_a = ord("A")
+        n = len(s)
+
+        for right in range(n):
+            idx = ord(s[right]) - ord_a
+            count = arr[idx] + 1
+            arr[idx] = count
+            if count > max_freq:
+                max_freq = count
+
+            if (right - left + 1) - max_freq > k:
+                arr[ord(s[left]) - ord_a] -= 1
                 left += 1
-            window_len = right-left+1
-            if window_len > best:
-                best = window_len
-        return best
-        
+
+        return n - left
