@@ -3,8 +3,8 @@ class Solution:
         solutions = []
         board = [["."] * n for _ in range(n)]
         cols = set()
-        pos_diags = set()  # row + col
-        neg_diags = set()  # row - col
+        pos_diags = set()  
+        neg_diags = set()  
 
         def backtrack(row: int) -> None:
             if row == n:
