@@ -1,0 +1,2335 @@
+{
+ "version": 1,
+ "problems": {
+  "a-number-after-a-double-reversal": {
+   "difficulty": "Easy",
+   "id": "2119",
+   "slug": "a-number-after-a-double-reversal",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": null,
+     "id": "2214363305",
+     "lang": "python3",
+     "memory": "19 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796959751000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": null,
+     "id": "2214395123",
+     "lang": "python3",
+     "memory": "19.2 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796963135000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": "estimate",
+     "id": "2214395291",
+     "lang": "python3",
+     "memory": "19 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(1)",
+     "ts": 1796963149000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "A Number After a Double Reversal",
+   "topics": []
+  },
+  "add-digits": {
+   "difficulty": "Easy",
+   "id": "258",
+   "slug": "add-digits",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": null,
+     "id": "2214372175",
+     "lang": "python3",
+     "memory": "18.9 MB",
+     "memoryPct": null,
+     "runtime": "2 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796960909000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": null,
+     "id": "2214372543",
+     "lang": "python3",
+     "memory": "19.1 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796960950000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": null,
+     "id": "2214372710",
+     "lang": "python3",
+     "memory": "19 MB",
+     "memoryPct": null,
+     "runtime": "1 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796960967000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": null,
+     "id": "2214372814",
+     "lang": "python3",
+     "memory": "18.9 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796960979000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": "estimate",
+     "id": "2214397023",
+     "lang": "python3",
+     "memory": "19.2 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(1)",
+     "ts": 1796963294000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Add Digits",
+   "topics": []
+  },
+  "add-two-integers": {
+   "difficulty": "Easy",
+   "id": "2235",
+   "slug": "add-two-integers",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": null,
+     "id": "2214360321",
+     "lang": "python3",
+     "memory": "19.2 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796959296000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": "estimate",
+     "id": "2214395039",
+     "lang": "python3",
+     "memory": "18.9 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(1)",
+     "ts": 1796963128000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Add Two Integers",
+   "topics": []
+  },
+  "baseball-game": {
+   "difficulty": "Easy",
+   "id": "682",
+   "slug": "baseball-game",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2218211724",
+     "lang": "python3",
+     "memory": "19.4 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": "O(n)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1797404818000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Baseball Game",
+   "topics": []
+  },
+  "best-time-to-buy-and-sell-stock": {
+   "difficulty": "Easy",
+   "id": "121",
+   "slug": "best-time-to-buy-and-sell-stock",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": null,
+     "id": "2218161079",
+     "lang": "python3",
+     "memory": "28.5 MB",
+     "memoryPct": null,
+     "runtime": "66 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1797400867000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": "estimate",
+     "id": "2218162973",
+     "lang": "python3",
+     "memory": "28.6 MB",
+     "memoryPct": null,
+     "runtime": "36 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1797401007000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Best Time to Buy and Sell Stock",
+   "topics": []
+  },
+  "binary-search": {
+   "difficulty": "Easy",
+   "id": "704",
+   "slug": "binary-search",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2218895445",
+     "lang": "python3",
+     "memory": "27.2 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": "O(log n)",
+     "status": "Accepted",
+     "time": "O(log n)",
+     "ts": 1797487518000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Binary Search",
+   "topics": []
+  },
+  "binary-tree-inorder-traversal": {
+   "difficulty": "Easy",
+   "id": "94",
+   "slug": "binary-tree-inorder-traversal",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2219618770",
+     "lang": "python3",
+     "memory": "19.2 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": "O(h)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1797575071000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Binary Tree Inorder Traversal",
+   "topics": []
+  },
+  "binary-tree-level-order-traversal": {
+   "difficulty": "Medium",
+   "id": "102",
+   "slug": "binary-tree-level-order-traversal",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": null,
+     "id": "2219635323",
+     "lang": "python3",
+     "memory": "19.8 MB",
+     "memoryPct": null,
+     "runtime": "1 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1797576422000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": "estimate",
+     "id": "2219650597",
+     "lang": "python3",
+     "memory": "19.8 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": "O(n)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1797577878000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Binary Tree Level Order Traversal",
+   "topics": []
+  },
+  "binary-tree-postorder-traversal": {
+   "difficulty": "Easy",
+   "id": "145",
+   "slug": "binary-tree-postorder-traversal",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2219620070",
+     "lang": "python3",
+     "memory": "19.3 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": "O(h)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1797575174000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Binary Tree Postorder Traversal",
+   "topics": []
+  },
+  "binary-tree-preorder-traversal": {
+   "difficulty": "Easy",
+   "id": "144",
+   "slug": "binary-tree-preorder-traversal",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2219619556",
+     "lang": "python3",
+     "memory": "19.1 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": "O(h)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1797575134000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Binary Tree Preorder Traversal",
+   "topics": []
+  },
+  "calculate-delayed-arrival-time": {
+   "difficulty": "Easy",
+   "id": "2651",
+   "slug": "calculate-delayed-arrival-time",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": null,
+     "id": "2214407156",
+     "lang": "python3",
+     "memory": "19 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796964132000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": null,
+     "id": "2214407990",
+     "lang": "python3",
+     "memory": "19.1 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796964198000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": null,
+     "id": "2214408629",
+     "lang": "python3",
+     "memory": "19.2 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796964245000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": null,
+     "id": "2214408758",
+     "lang": "python3",
+     "memory": "18.8 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796964255000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": null,
+     "id": "2214410587",
+     "lang": "cpp",
+     "memory": "8.3 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796964401000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": null,
+     "id": "2214411686",
+     "lang": "python3",
+     "memory": "19.2 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796964492000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": null,
+     "id": "2214439392",
+     "lang": "python3",
+     "memory": "19.1 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796966829000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": null,
+     "id": "2214440076",
+     "lang": "python3",
+     "memory": "19.1 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796966884000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": null,
+     "id": "2214440608",
+     "lang": "python3",
+     "memory": "19 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796966924000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": null,
+     "id": "2214459879",
+     "lang": "python3",
+     "memory": "19 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796968383000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": "estimate",
+     "id": "2214484395",
+     "lang": "python3",
+     "memory": "19.2 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(1)",
+     "ts": 1796970043000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Calculate Delayed Arrival Time",
+   "topics": []
+  },
+  "check-if-string-is-a-prefix-of-array": {
+   "difficulty": "Easy",
+   "id": "1961",
+   "slug": "check-if-string-is-a-prefix-of-array",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2220265888",
+     "lang": "python3",
+     "memory": "19.2 MB",
+     "memoryPct": null,
+     "runtime": "1 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1797661875000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Check If String Is a Prefix of Array",
+   "topics": []
+  },
+  "container-with-most-water": {
+   "difficulty": "Medium",
+   "id": "11",
+   "slug": "container-with-most-water",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": null,
+     "id": "2216629533",
+     "lang": "python3",
+     "memory": "29.7 MB",
+     "memoryPct": null,
+     "runtime": "58 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1797229211000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": "estimate",
+     "id": "2226721628",
+     "lang": "python3",
+     "memory": "29.4 MB",
+     "memoryPct": null,
+     "runtime": "59 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1798469494000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Container With Most Water",
+   "topics": []
+  },
+  "contains-duplicate": {
+   "difficulty": "Easy",
+   "id": "217",
+   "slug": "contains-duplicate",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": null,
+     "id": "2215305508",
+     "lang": "python3",
+     "memory": "38.5 MB",
+     "memoryPct": null,
+     "runtime": "38 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1797067182000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": "estimate",
+     "id": "2215306624",
+     "lang": "python3",
+     "memory": "33.1 MB",
+     "memoryPct": null,
+     "runtime": "12 ms",
+     "runtimePct": null,
+     "space": "O(n)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1797067281000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Contains Duplicate",
+   "topics": []
+  },
+  "count-nice-pairs-in-an-array": {
+   "difficulty": "Medium",
+   "id": "1814",
+   "slug": "count-nice-pairs-in-an-array",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": null,
+     "id": "2214559761",
+     "lang": "python3",
+     "memory": "27.8 MB",
+     "memoryPct": null,
+     "runtime": "154 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796976597000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": "estimate",
+     "id": "2214561214",
+     "lang": "python3",
+     "memory": "28.2 MB",
+     "memoryPct": null,
+     "runtime": "157 ms",
+     "runtimePct": null,
+     "space": "O(n)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1796976738000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Count Nice Pairs in an Array",
+   "topics": []
+  },
+  "count-of-matches-in-tournament": {
+   "difficulty": "Easy",
+   "id": "1688",
+   "slug": "count-of-matches-in-tournament",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": null,
+     "id": "2214382902",
+     "lang": "python3",
+     "memory": "18.9 MB",
+     "memoryPct": null,
+     "runtime": "41 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796962041000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": null,
+     "id": "2214389081",
+     "lang": "cpp",
+     "memory": "7.8 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796962592000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": null,
+     "id": "2214390840",
+     "lang": "cpp",
+     "memory": "7.6 MB",
+     "memoryPct": null,
+     "runtime": "2 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796962748000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": null,
+     "id": "2214393704",
+     "lang": "cpp",
+     "memory": "7.8 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796963013000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": null,
+     "id": "2214394075",
+     "lang": "python3",
+     "memory": "19 MB",
+     "memoryPct": null,
+     "runtime": "46 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796963049000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": null,
+     "id": "2214394372",
+     "lang": "python3",
+     "memory": "18.9 MB",
+     "memoryPct": null,
+     "runtime": "46 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796963076000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": null,
+     "id": "2214395745",
+     "lang": "python3",
+     "memory": "18.9 MB",
+     "memoryPct": null,
+     "runtime": "48 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796963188000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": "estimate",
+     "id": "2214396101",
+     "lang": "python3",
+     "memory": "18.9 MB",
+     "memoryPct": null,
+     "runtime": "44 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(1)",
+     "ts": 1796963217000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Count of Matches in Tournament",
+   "topics": []
+  },
+  "divisor-game": {
+   "difficulty": "Easy",
+   "id": "1025",
+   "slug": "divisor-game",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": null,
+     "id": "2214366779",
+     "lang": "python3",
+     "memory": "19.1 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796960259000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": "estimate",
+     "id": "2214396420",
+     "lang": "python3",
+     "memory": "19.2 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(1)",
+     "ts": 1796963244000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Divisor Game",
+   "topics": []
+  },
+  "fibonacci-number": {
+   "difficulty": "Easy",
+   "id": "509",
+   "slug": "fibonacci-number",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2218897097",
+     "lang": "python3",
+     "memory": "18.9 MB",
+     "memoryPct": null,
+     "runtime": "285 ms",
+     "runtimePct": null,
+     "space": "O(n)",
+     "status": "Accepted",
+     "time": "O(2ⁿ)",
+     "ts": 1797487623000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Fibonacci Number",
+   "topics": []
+  },
+  "find-peak-element": {
+   "difficulty": "Medium",
+   "id": "162",
+   "slug": "find-peak-element",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2216591258",
+     "lang": "python3",
+     "memory": "19.3 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1797226117000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Find Peak Element",
+   "topics": []
+  },
+  "find-pivot-index": {
+   "difficulty": "Easy",
+   "id": "724",
+   "slug": "find-pivot-index",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2217280620",
+     "lang": "python3",
+     "memory": "20.2 MB",
+     "memoryPct": null,
+     "runtime": "5250 ms",
+     "runtimePct": null,
+     "space": "O(n)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1797304629000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Find Pivot Index",
+   "topics": []
+  },
+  "find-the-highest-altitude": {
+   "difficulty": "Easy",
+   "id": "1732",
+   "slug": "find-the-highest-altitude",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2215431299",
+     "lang": "python3",
+     "memory": "19.1 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": "O(n)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1797081570000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Find the Highest Altitude",
+   "topics": []
+  },
+  "first-unique-character-in-a-string": {
+   "difficulty": "Easy",
+   "id": "387",
+   "slug": "first-unique-character-in-a-string",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2214511153",
+     "lang": "python3",
+     "memory": "19.5 MB",
+     "memoryPct": null,
+     "runtime": "69 ms",
+     "runtimePct": null,
+     "space": "O(n)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1796971969000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "First Unique Character in a String",
+   "topics": []
+  },
+  "greatest-common-divisor-of-strings": {
+   "difficulty": "Easy",
+   "id": "1071",
+   "slug": "greatest-common-divisor-of-strings",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": null,
+     "id": "2176748752",
+     "lang": "python3",
+     "memory": "19.3 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1792471893000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": "estimate",
+     "id": "2214396310",
+     "lang": "python3",
+     "memory": "19.2 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": "O(n)",
+     "status": "Accepted",
+     "time": "O(1)",
+     "ts": 1796963234000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Greatest Common Divisor of Strings",
+   "topics": []
+  },
+  "insert-into-a-binary-search-tree": {
+   "difficulty": "Medium",
+   "id": "701",
+   "slug": "insert-into-a-binary-search-tree",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2219693966",
+     "lang": "python3",
+     "memory": "21 MB",
+     "memoryPct": null,
+     "runtime": "1 ms",
+     "runtimePct": null,
+     "space": "O(h)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1797582907000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Insert into a Binary Search Tree",
+   "topics": []
+  },
+  "k-items-with-the-maximum-sum": {
+   "difficulty": "Easy",
+   "id": "2600",
+   "slug": "k-items-with-the-maximum-sum",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": null,
+     "id": "2214417528",
+     "lang": "python3",
+     "memory": "19.1 MB",
+     "memoryPct": null,
+     "runtime": "2 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796964962000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": "estimate",
+     "id": "2214418744",
+     "lang": "python3",
+     "memory": "19.2 MB",
+     "memoryPct": null,
+     "runtime": "2 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(1)",
+     "ts": 1796965062000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "K Items With the Maximum Sum",
+   "topics": []
+  },
+  "left-and-right-sum-differences": {
+   "difficulty": "Easy",
+   "id": "2574",
+   "slug": "left-and-right-sum-differences",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2215470291",
+     "lang": "python3",
+     "memory": "19.4 MB",
+     "memoryPct": null,
+     "runtime": "147 ms",
+     "runtimePct": null,
+     "space": "O(n)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1797085486000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Left and Right Sum Differences",
+   "topics": []
+  },
+  "longest-consecutive-sequence": {
+   "difficulty": "Medium",
+   "id": "128",
+   "slug": "longest-consecutive-sequence",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": null,
+     "id": "2214643351",
+     "lang": "python3",
+     "memory": "36.5 MB",
+     "memoryPct": null,
+     "runtime": "49 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796983539000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": "estimate",
+     "id": "2216687748",
+     "lang": "python3",
+     "memory": "36.6 MB",
+     "memoryPct": null,
+     "runtime": "45 ms",
+     "runtimePct": null,
+     "space": "O(n)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1797234131000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Longest Consecutive Sequence",
+   "topics": []
+  },
+  "longest-repeating-character-replacement": {
+   "difficulty": "Medium",
+   "id": "424",
+   "slug": "longest-repeating-character-replacement",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": null,
+     "id": "2213879375",
+     "lang": "python3",
+     "memory": "19.6 MB",
+     "memoryPct": null,
+     "runtime": "67 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796898227000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": null,
+     "id": "2213880790",
+     "lang": "python3",
+     "memory": "19.5 MB",
+     "memoryPct": null,
+     "runtime": "67 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796898363000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": null,
+     "id": "2213880898",
+     "lang": "python3",
+     "memory": "19.5 MB",
+     "memoryPct": null,
+     "runtime": "68 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796898375000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": null,
+     "id": "2213881836",
+     "lang": "python3",
+     "memory": "19.7 MB",
+     "memoryPct": null,
+     "runtime": "50 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796898462000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": "estimate",
+     "id": "2214396697",
+     "lang": "python3",
+     "memory": "19.5 MB",
+     "memoryPct": null,
+     "runtime": "48 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1796963267000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Longest Repeating Character Replacement",
+   "topics": []
+  },
+  "majority-element": {
+   "difficulty": "Easy",
+   "id": "169",
+   "slug": "majority-element",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2218461311",
+     "lang": "python3",
+     "memory": "21.4 MB",
+     "memoryPct": null,
+     "runtime": "15 ms",
+     "runtimePct": null,
+     "space": "O(n)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1797429831000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Majority Element",
+   "topics": []
+  },
+  "maximum-absolute-sum-of-any-subarray": {
+   "difficulty": "Medium",
+   "id": "1749",
+   "slug": "maximum-absolute-sum-of-any-subarray",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2217293010",
+     "lang": "python3",
+     "memory": "30.3 MB",
+     "memoryPct": null,
+     "runtime": "36 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1797306413000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Maximum Absolute Sum of Any Subarray",
+   "topics": []
+  },
+  "maximum-nesting-depth-of-the-parentheses": {
+   "difficulty": "Easy",
+   "id": "1614",
+   "slug": "maximum-nesting-depth-of-the-parentheses",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": null,
+     "id": "2155769537",
+     "lang": "python3",
+     "memory": "19.1 MB",
+     "memoryPct": null,
+     "runtime": "3 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1790585512000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": null,
+     "id": "2155772629",
+     "lang": "python3",
+     "memory": "19.2 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1790585712000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": "estimate",
+     "id": "2214396251",
+     "lang": "python3",
+     "memory": "19.2 MB",
+     "memoryPct": null,
+     "runtime": "1 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1796963229000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Maximum Nesting Depth of the Parentheses",
+   "topics": []
+  },
+  "maximum-subarray": {
+   "difficulty": "Medium",
+   "id": "53",
+   "slug": "maximum-subarray",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2217284163",
+     "lang": "python3",
+     "memory": "31.1 MB",
+     "memoryPct": null,
+     "runtime": "39 ms",
+     "runtimePct": null,
+     "space": "O(n)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1797305166000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Maximum Subarray",
+   "topics": []
+  },
+  "merge-intervals": {
+   "difficulty": "Medium",
+   "id": "56",
+   "slug": "merge-intervals",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2217565203",
+     "lang": "python3",
+     "memory": "23.3 MB",
+     "memoryPct": null,
+     "runtime": "8 ms",
+     "runtimePct": null,
+     "space": "O(n)",
+     "status": "Accepted",
+     "time": "O(n log n)",
+     "ts": 1797328916000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Merge Intervals",
+   "topics": []
+  },
+  "merge-sorted-array": {
+   "difficulty": "Easy",
+   "id": "88",
+   "slug": "merge-sorted-array",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": null,
+     "id": "2217424737",
+     "lang": "python3",
+     "memory": "19.1 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1797316790000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": "estimate",
+     "id": "2217430890",
+     "lang": "python3",
+     "memory": "19 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1797317254000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Merge Sorted Array",
+   "topics": []
+  },
+  "merge-strings-alternately": {
+   "difficulty": "Easy",
+   "id": "1768",
+   "slug": "merge-strings-alternately",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": null,
+     "id": "2155751873",
+     "lang": "python3",
+     "memory": "19.3 MB",
+     "memoryPct": null,
+     "runtime": "53 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1790584241000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": null,
+     "id": "2176500165",
+     "lang": "python3",
+     "memory": "19.1 MB",
+     "memoryPct": null,
+     "runtime": "46 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1792434014000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": null,
+     "id": "2176501513",
+     "lang": "python3",
+     "memory": "18.7 MB",
+     "memoryPct": null,
+     "runtime": "53 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1792434094000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": "estimate",
+     "id": "2214395611",
+     "lang": "python3",
+     "memory": "19.2 MB",
+     "memoryPct": null,
+     "runtime": "47 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1796963179000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Merge Strings Alternately",
+   "topics": []
+  },
+  "min-stack": {
+   "difficulty": "Medium",
+   "id": "155",
+   "slug": "min-stack",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2218149524",
+     "lang": "python3",
+     "memory": "31.1 MB",
+     "memoryPct": null,
+     "runtime": "264 ms",
+     "runtimePct": null,
+     "space": "O(n)",
+     "status": "Accepted",
+     "time": "O(n · 2ⁿ)",
+     "ts": 1797400019000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Min Stack",
+   "topics": []
+  },
+  "minimum-cuts-to-divide-a-circle": {
+   "difficulty": "Easy",
+   "id": "2481",
+   "slug": "minimum-cuts-to-divide-a-circle",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": null,
+     "id": "2214364864",
+     "lang": "python3",
+     "memory": "19.2 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796959984000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": "estimate",
+     "id": "2214394916",
+     "lang": "python3",
+     "memory": "19.2 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(1)",
+     "ts": 1796963119000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Minimum Cuts to Divide a Circle",
+   "topics": []
+  },
+  "minimum-lights-to-illuminate-a-road": {
+   "difficulty": "Medium",
+   "id": "3964",
+   "slug": "minimum-lights-to-illuminate-a-road",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2226699077",
+     "lang": "python3",
+     "memory": "31 MB",
+     "memoryPct": null,
+     "runtime": "250 ms",
+     "runtimePct": null,
+     "space": "O(n)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1798467651000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Minimum Lights to Illuminate a Road",
+   "topics": []
+  },
+  "minimum-number-of-arrows-to-burst-balloons": {
+   "difficulty": "Medium",
+   "id": "452",
+   "slug": "minimum-number-of-arrows-to-burst-balloons",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2217562149",
+     "lang": "python3",
+     "memory": "53.5 MB",
+     "memoryPct": null,
+     "runtime": "63 ms",
+     "runtimePct": null,
+     "space": "O(n)",
+     "status": "Accepted",
+     "time": "O(n log n)",
+     "ts": 1797328651000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Minimum Number of Arrows to Burst Balloons",
+   "topics": []
+  },
+  "move-zeroes": {
+   "difficulty": "Easy",
+   "id": "283",
+   "slug": "move-zeroes",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": null,
+     "id": "2213445893",
+     "lang": "python3",
+     "memory": "20.3 MB",
+     "memoryPct": null,
+     "runtime": "6 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796843796000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": "estimate",
+     "id": "2214396944",
+     "lang": "python3",
+     "memory": "20.3 MB",
+     "memoryPct": null,
+     "runtime": "5 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1796963288000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Move Zeroes",
+   "topics": []
+  },
+  "n-queens": {
+   "difficulty": "Hard",
+   "id": "51",
+   "slug": "n-queens",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": null,
+     "id": "2214483379",
+     "lang": "python3",
+     "memory": "19.6 MB",
+     "memoryPct": null,
+     "runtime": "9 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796969975000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": "estimate",
+     "id": "2218898302",
+     "lang": "python3",
+     "memory": "19.7 MB",
+     "memoryPct": null,
+     "runtime": "10 ms",
+     "runtimePct": null,
+     "space": "O(m · n)",
+     "status": "Accepted",
+     "time": "O(n · 2ⁿ)",
+     "ts": 1797487703000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "N-Queens",
+   "topics": []
+  },
+  "nim-game": {
+   "difficulty": "Easy",
+   "id": "292",
+   "slug": "nim-game",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": null,
+     "id": "2214368179",
+     "lang": "python3",
+     "memory": "19 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796960442000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": "estimate",
+     "id": "2214396860",
+     "lang": "python3",
+     "memory": "19.2 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(1)",
+     "ts": 1796963281000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Nim Game",
+   "topics": []
+  },
+  "non-overlapping-intervals": {
+   "difficulty": "Medium",
+   "id": "435",
+   "slug": "non-overlapping-intervals",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2217559523",
+     "lang": "python3",
+     "memory": "49.2 MB",
+     "memoryPct": null,
+     "runtime": "69 ms",
+     "runtimePct": null,
+     "space": "O(n)",
+     "status": "Accepted",
+     "time": "O(n log n)",
+     "ts": 1797328437000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Non-overlapping Intervals",
+   "topics": []
+  },
+  "palindrome-number": {
+   "difficulty": "Easy",
+   "id": "9",
+   "slug": "palindrome-number",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2214876653",
+     "lang": "python3",
+     "memory": "19.3 MB",
+     "memoryPct": null,
+     "runtime": "14 ms",
+     "runtimePct": null,
+     "space": "O(n)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1797006638000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Palindrome Number",
+   "topics": []
+  },
+  "peak-index-in-a-mountain-array": {
+   "difficulty": "Medium",
+   "id": "852",
+   "slug": "peak-index-in-a-mountain-array",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2216593468",
+     "lang": "python3",
+     "memory": "31.3 MB",
+     "memoryPct": null,
+     "runtime": "6 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1797226316000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Peak Index in a Mountain Array",
+   "topics": []
+  },
+  "powx-n": {
+   "difficulty": "Medium",
+   "id": "50",
+   "slug": "powx-n",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2218303938",
+     "lang": "python3",
+     "memory": "19.5 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(1)",
+     "ts": 1797413378000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Pow(x, n)",
+   "topics": []
+  },
+  "ransom-note": {
+   "difficulty": "Easy",
+   "id": "383",
+   "slug": "ransom-note",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": null,
+     "id": "2214634418",
+     "lang": "python3",
+     "memory": "19.6 MB",
+     "memoryPct": null,
+     "runtime": "28 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796982768000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": null,
+     "id": "2214634902",
+     "lang": "python3",
+     "memory": "19.3 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796982810000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": "estimate",
+     "id": "2214635183",
+     "lang": "python3",
+     "memory": "19.4 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": "O(n)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1796982835000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Ransom Note",
+   "topics": []
+  },
+  "remove-all-adjacent-duplicates-in-string": {
+   "difficulty": "Easy",
+   "id": "1047",
+   "slug": "remove-all-adjacent-duplicates-in-string",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2218134337",
+     "lang": "python3",
+     "memory": "20 MB",
+     "memoryPct": null,
+     "runtime": "19 ms",
+     "runtimePct": null,
+     "space": "O(n)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1797398853000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Remove All Adjacent Duplicates In String",
+   "topics": []
+  },
+  "reverse-string": {
+   "difficulty": "Easy",
+   "id": "344",
+   "slug": "reverse-string",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2214488729",
+     "lang": "python3",
+     "memory": "23.3 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1796970329000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Reverse String",
+   "topics": []
+  },
+  "rotate-array": {
+   "difficulty": "Medium",
+   "id": "189",
+   "slug": "rotate-array",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2216530799",
+     "lang": "python3",
+     "memory": "35.2 MB",
+     "memoryPct": null,
+     "runtime": "27 ms",
+     "runtimePct": null,
+     "space": "O(n)",
+     "status": "Accepted",
+     "time": "O(1)",
+     "ts": 1797220325000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Rotate Array",
+   "topics": []
+  },
+  "running-sum-of-1d-array": {
+   "difficulty": "Easy",
+   "id": "1480",
+   "slug": "running-sum-of-1d-array",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": null,
+     "id": "2215428370",
+     "lang": "python3",
+     "memory": "19.1 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1797081256000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": "estimate",
+     "id": "2215429145",
+     "lang": "python3",
+     "memory": "19.2 MB",
+     "memoryPct": null,
+     "runtime": "1 ms",
+     "runtimePct": null,
+     "space": "O(n)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1797081342000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Running Sum of 1d Array",
+   "topics": []
+  },
+  "search-a-2d-matrix": {
+   "difficulty": "Medium",
+   "id": "74",
+   "slug": "search-a-2d-matrix",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2217571555",
+     "lang": "python3",
+     "memory": "19.3 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(log n)",
+     "ts": 1797329468000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Search a 2D Matrix",
+   "topics": []
+  },
+  "search-in-a-binary-search-tree": {
+   "difficulty": "Easy",
+   "id": "700",
+   "slug": "search-in-a-binary-search-tree",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2219713722",
+     "lang": "python3",
+     "memory": "20.6 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1797584774000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Search in a Binary Search Tree",
+   "topics": []
+  },
+  "smallest-even-multiple": {
+   "difficulty": "Easy",
+   "id": "2413",
+   "slug": "smallest-even-multiple",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2214399981",
+     "lang": "python3",
+     "memory": "19.1 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(1)",
+     "ts": 1796963536000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Smallest Even Multiple",
+   "topics": []
+  },
+  "sort-an-array": {
+   "difficulty": "Medium",
+   "id": "912",
+   "slug": "sort-an-array",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2217433007",
+     "lang": "python3",
+     "memory": "28.7 MB",
+     "memoryPct": null,
+     "runtime": "625 ms",
+     "runtimePct": null,
+     "space": "O(n)",
+     "status": "Accepted",
+     "time": "O(n log n)",
+     "ts": 1797317420000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Sort an Array",
+   "topics": []
+  },
+  "sort-colors": {
+   "difficulty": "Medium",
+   "id": "75",
+   "slug": "sort-colors",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2217444438",
+     "lang": "python3",
+     "memory": "19.2 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1797318299000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Sort Colors",
+   "topics": []
+  },
+  "student-attendance-record-i": {
+   "difficulty": "Easy",
+   "id": "551",
+   "slug": "student-attendance-record-i",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2214501054",
+     "lang": "python3",
+     "memory": "19.2 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1796971205000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Student Attendance Record I",
+   "topics": []
+  },
+  "subarray-sum-equals-k": {
+   "difficulty": "Medium",
+   "id": "560",
+   "slug": "subarray-sum-equals-k",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2216692132",
+     "lang": "python3",
+     "memory": "21.8 MB",
+     "memoryPct": null,
+     "runtime": "31 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1797234575000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Subarray Sum Equals K",
+   "topics": []
+  },
+  "two-sum": {
+   "difficulty": "Easy",
+   "id": "1",
+   "slug": "two-sum",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": null,
+     "id": "2155792261",
+     "lang": "python3",
+     "memory": "19.7 MB",
+     "memoryPct": null,
+     "runtime": "4038 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1790586959000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": null,
+     "id": "2214397141",
+     "lang": "python3",
+     "memory": "19.5 MB",
+     "memoryPct": null,
+     "runtime": "4081 ms",
+     "runtimePct": null,
+     "space": null,
+     "status": "Accepted",
+     "time": null,
+     "ts": 1796963305000,
+     "tz": 330,
+     "updatedAt": 0
+    },
+    {
+     "cxSource": "estimate",
+     "id": "2214397478",
+     "lang": "python3",
+     "memory": "19.5 MB",
+     "memoryPct": null,
+     "runtime": "3516 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(n²)",
+     "ts": 1796963331000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Two Sum",
+   "topics": []
+  },
+  "valid-anagram": {
+   "difficulty": "Easy",
+   "id": "242",
+   "slug": "valid-anagram",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2214627938",
+     "lang": "python3",
+     "memory": "19.3 MB",
+     "memoryPct": null,
+     "runtime": "11 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1796982218000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Valid Anagram",
+   "topics": []
+  },
+  "valid-parentheses": {
+   "difficulty": "Easy",
+   "id": "20",
+   "slug": "valid-parentheses",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2218083240",
+     "lang": "python3",
+     "memory": "19.2 MB",
+     "memoryPct": null,
+     "runtime": "0 ms",
+     "runtimePct": null,
+     "space": "O(n)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1797394386000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Valid Parentheses",
+   "topics": []
+  },
+  "valid-sudoku": {
+   "difficulty": "Medium",
+   "id": "36",
+   "slug": "valid-sudoku",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2214648957",
+     "lang": "python3",
+     "memory": "19 MB",
+     "memoryPct": null,
+     "runtime": "2 ms",
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(1)",
+     "ts": 1796984058000,
+     "tz": 330,
+     "updatedAt": 0
+    }
+   ],
+   "title": "Valid Sudoku",
+   "topics": []
+  }
+ }
+}
