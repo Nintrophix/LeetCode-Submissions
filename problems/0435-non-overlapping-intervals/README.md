@@ -1,6 +1,7 @@
 # [435. Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/)
 
-**Difficulty:** Medium
+**Difficulty:** Medium  
+**Topics:** Array, Dynamic Programming, Greedy, Sorting
 
 ## Submissions
 

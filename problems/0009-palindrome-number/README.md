@@ -1,6 +1,7 @@
 # [9. Palindrome Number](https://leetcode.com/problems/palindrome-number/)
 
-**Difficulty:** Easy
+**Difficulty:** Easy  
+**Topics:** Math
 
 ## Submissions
 

@@ -1,6 +1,7 @@
 # [162. Find Peak Element](https://leetcode.com/problems/find-peak-element/)
 
-**Difficulty:** Medium
+**Difficulty:** Medium  
+**Topics:** Array, Binary Search
 
 ## Submissions
 

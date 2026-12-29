@@ -1,6 +1,7 @@
 # [155. Min Stack](https://leetcode.com/problems/min-stack/)
 
-**Difficulty:** Medium
+**Difficulty:** Medium  
+**Topics:** Stack, Design
 
 ## Submissions
 

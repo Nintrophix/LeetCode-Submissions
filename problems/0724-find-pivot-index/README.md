@@ -1,6 +1,7 @@
 # [724. Find Pivot Index](https://leetcode.com/problems/find-pivot-index/)
 
-**Difficulty:** Easy
+**Difficulty:** Easy  
+**Topics:** Array, Prefix Sum
 
 ## Submissions
 

@@ -1,6 +1,7 @@
 # [551. Student Attendance Record I](https://leetcode.com/problems/student-attendance-record-i/)
 
-**Difficulty:** Easy
+**Difficulty:** Easy  
+**Topics:** String
 
 ## Submissions
 

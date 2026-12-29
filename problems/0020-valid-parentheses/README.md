@@ -1,6 +1,7 @@
 # [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/)
 
-**Difficulty:** Easy
+**Difficulty:** Easy  
+**Topics:** String, Stack, Bracket Sequences
 
 ## Submissions
 

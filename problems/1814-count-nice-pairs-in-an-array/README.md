@@ -1,6 +1,7 @@
 # [1814. Count Nice Pairs in an Array](https://leetcode.com/problems/count-nice-pairs-in-an-array/)
 
-**Difficulty:** Medium
+**Difficulty:** Medium  
+**Topics:** Array, Hash Table, Math, Counting
 
 ## Submissions
 

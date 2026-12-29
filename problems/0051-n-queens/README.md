@@ -1,6 +1,7 @@
 # [51. N-Queens](https://leetcode.com/problems/n-queens/)
 
-**Difficulty:** Hard
+**Difficulty:** Hard  
+**Topics:** Array, Backtracking, Algorithm X
 
 ## Submissions
 

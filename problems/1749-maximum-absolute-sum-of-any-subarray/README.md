@@ -1,6 +1,7 @@
 # [1749. Maximum Absolute Sum of Any Subarray](https://leetcode.com/problems/maximum-absolute-sum-of-any-subarray/)
 
-**Difficulty:** Medium
+**Difficulty:** Medium  
+**Topics:** Array, Dynamic Programming
 
 ## Submissions
 

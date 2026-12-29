@@ -1,6 +1,7 @@
 # [2235. Add Two Integers](https://leetcode.com/problems/add-two-integers/)
 
-**Difficulty:** Easy
+**Difficulty:** Easy  
+**Topics:** Math
 
 ## Submissions
 

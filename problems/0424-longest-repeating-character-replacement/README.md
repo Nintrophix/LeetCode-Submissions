@@ -1,6 +1,7 @@
 # [424. Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/)
 
-**Difficulty:** Medium
+**Difficulty:** Medium  
+**Topics:** Hash Table, String, Sliding Window
 
 ## Submissions
 

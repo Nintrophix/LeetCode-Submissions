@@ -1,6 +1,7 @@
 # [383. Ransom Note](https://leetcode.com/problems/ransom-note/)
 
-**Difficulty:** Easy
+**Difficulty:** Easy  
+**Topics:** Hash Table, String, Counting
 
 ## Submissions
 

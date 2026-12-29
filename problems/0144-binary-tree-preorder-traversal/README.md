@@ -1,6 +1,7 @@
 # [144. Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/)
 
-**Difficulty:** Easy
+**Difficulty:** Easy  
+**Topics:** Stack, Tree, Depth-First Search, Binary Tree
 
 ## Submissions
 

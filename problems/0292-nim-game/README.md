@@ -1,6 +1,7 @@
 # [292. Nim Game](https://leetcode.com/problems/nim-game/)
 
-**Difficulty:** Easy
+**Difficulty:** Easy  
+**Topics:** Math, Brainteaser, Minimax, Game Theory, Nim Game, Impartial Game
 
 ## Submissions
 

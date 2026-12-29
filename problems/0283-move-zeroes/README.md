@@ -1,6 +1,7 @@
 # [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/)
 
-**Difficulty:** Easy
+**Difficulty:** Easy  
+**Topics:** Array, Two Pointers
 
 ## Submissions
 

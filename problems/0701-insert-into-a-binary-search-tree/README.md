@@ -1,6 +1,7 @@
 # [701. Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree/)
 
-**Difficulty:** Medium
+**Difficulty:** Medium  
+**Topics:** Tree, Binary Search Tree, Binary Tree
 
 ## Submissions
 

@@ -1,6 +1,7 @@
 # [704. Binary Search](https://leetcode.com/problems/binary-search/)
 
-**Difficulty:** Easy
+**Difficulty:** Easy  
+**Topics:** Array, Binary Search
 
 ## Submissions
 

@@ -1,6 +1,7 @@
 # [1. Two Sum](https://leetcode.com/problems/two-sum/)
 
-**Difficulty:** Easy
+**Difficulty:** Easy  
+**Topics:** Array, Hash Table
 
 ## Submissions
 

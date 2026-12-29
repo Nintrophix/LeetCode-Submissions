@@ -1,6 +1,7 @@
 # [50. Pow(x, n)](https://leetcode.com/problems/powx-n/)
 
-**Difficulty:** Medium
+**Difficulty:** Medium  
+**Topics:** Math, Recursion
 
 ## Submissions
 

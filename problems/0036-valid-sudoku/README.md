@@ -1,6 +1,7 @@
 # [36. Valid Sudoku](https://leetcode.com/problems/valid-sudoku/)
 
-**Difficulty:** Medium
+**Difficulty:** Medium  
+**Topics:** Array, Hash Table, Matrix
 
 ## Submissions
 

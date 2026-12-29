@@ -1,6 +1,7 @@
 # [74. Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/)
 
-**Difficulty:** Medium
+**Difficulty:** Medium  
+**Topics:** Array, Binary Search, Matrix
 
 ## Submissions
 

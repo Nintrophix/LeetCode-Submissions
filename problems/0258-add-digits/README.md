@@ -1,6 +1,7 @@
 # [258. Add Digits](https://leetcode.com/problems/add-digits/)
 
-**Difficulty:** Easy
+**Difficulty:** Easy  
+**Topics:** Math, Simulation, Number Theory
 
 ## Submissions
 

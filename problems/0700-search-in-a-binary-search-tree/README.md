@@ -1,6 +1,7 @@
 # [700. Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/)
 
-**Difficulty:** Easy
+**Difficulty:** Easy  
+**Topics:** Tree, Binary Search Tree, Binary Tree
 
 ## Submissions
 

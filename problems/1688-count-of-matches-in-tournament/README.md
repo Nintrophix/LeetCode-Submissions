@@ -1,6 +1,7 @@
 # [1688. Count of Matches in Tournament](https://leetcode.com/problems/count-of-matches-in-tournament/)
 
-**Difficulty:** Easy
+**Difficulty:** Easy  
+**Topics:** Math, Simulation
 
 ## Submissions
 

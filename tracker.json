@@ -54,7 +54,10 @@
     }
    ],
    "title": "A Number After a Double Reversal",
-   "topics": []
+   "topics": [
+    "Math"
+   ],
+   "topicsChecked": true
   },
   "add-digits": {
    "difficulty": "Easy",
@@ -139,7 +142,12 @@
     }
    ],
    "title": "Add Digits",
-   "topics": []
+   "topics": [
+    "Math",
+    "Simulation",
+    "Number Theory"
+   ],
+   "topicsChecked": true
   },
   "add-two-integers": {
    "difficulty": "Easy",
@@ -179,7 +187,10 @@
     }
    ],
    "title": "Add Two Integers",
-   "topics": []
+   "topics": [
+    "Math"
+   ],
+   "topicsChecked": true
   },
   "baseball-game": {
    "difficulty": "Easy",
@@ -204,7 +215,12 @@
     }
    ],
    "title": "Baseball Game",
-   "topics": []
+   "topics": [
+    "Array",
+    "Stack",
+    "Simulation"
+   ],
+   "topicsChecked": true
   },
   "best-time-to-buy-and-sell-stock": {
    "difficulty": "Easy",
@@ -244,7 +260,11 @@
     }
    ],
    "title": "Best Time to Buy and Sell Stock",
-   "topics": []
+   "topics": [
+    "Array",
+    "Dynamic Programming"
+   ],
+   "topicsChecked": true
   },
   "binary-search": {
    "difficulty": "Easy",
@@ -269,7 +289,11 @@
     }
    ],
    "title": "Binary Search",
-   "topics": []
+   "topics": [
+    "Array",
+    "Binary Search"
+   ],
+   "topicsChecked": true
   },
   "binary-tree-inorder-traversal": {
    "difficulty": "Easy",
@@ -294,7 +318,13 @@
     }
    ],
    "title": "Binary Tree Inorder Traversal",
-   "topics": []
+   "topics": [
+    "Stack",
+    "Tree",
+    "Depth-First Search",
+    "Binary Tree"
+   ],
+   "topicsChecked": true
   },
   "binary-tree-level-order-traversal": {
    "difficulty": "Medium",
@@ -334,7 +364,12 @@
     }
    ],
    "title": "Binary Tree Level Order Traversal",
-   "topics": []
+   "topics": [
+    "Tree",
+    "Breadth-First Search",
+    "Binary Tree"
+   ],
+   "topicsChecked": true
   },
   "binary-tree-postorder-traversal": {
    "difficulty": "Easy",
@@ -359,7 +394,13 @@
     }
    ],
    "title": "Binary Tree Postorder Traversal",
-   "topics": []
+   "topics": [
+    "Stack",
+    "Tree",
+    "Depth-First Search",
+    "Binary Tree"
+   ],
+   "topicsChecked": true
   },
   "binary-tree-preorder-traversal": {
    "difficulty": "Easy",
@@ -384,7 +425,13 @@
     }
    ],
    "title": "Binary Tree Preorder Traversal",
-   "topics": []
+   "topics": [
+    "Stack",
+    "Tree",
+    "Depth-First Search",
+    "Binary Tree"
+   ],
+   "topicsChecked": true
   },
   "calculate-delayed-arrival-time": {
    "difficulty": "Easy",
@@ -559,7 +606,10 @@
     }
    ],
    "title": "Calculate Delayed Arrival Time",
-   "topics": []
+   "topics": [
+    "Math"
+   ],
+   "topicsChecked": true
   },
   "check-if-string-is-a-prefix-of-array": {
    "difficulty": "Easy",
@@ -584,7 +634,12 @@
     }
    ],
    "title": "Check If String Is a Prefix of Array",
-   "topics": []
+   "topics": [
+    "Array",
+    "Two Pointers",
+    "String"
+   ],
+   "topicsChecked": true
   },
   "container-with-most-water": {
    "difficulty": "Medium",
@@ -624,7 +679,12 @@
     }
    ],
    "title": "Container With Most Water",
-   "topics": []
+   "topics": [
+    "Array",
+    "Two Pointers",
+    "Greedy"
+   ],
+   "topicsChecked": true
   },
   "contains-duplicate": {
    "difficulty": "Easy",
@@ -664,7 +724,12 @@
     }
    ],
    "title": "Contains Duplicate",
-   "topics": []
+   "topics": [
+    "Array",
+    "Hash Table",
+    "Sorting"
+   ],
+   "topicsChecked": true
   },
   "count-nice-pairs-in-an-array": {
    "difficulty": "Medium",
@@ -704,7 +769,13 @@
     }
    ],
    "title": "Count Nice Pairs in an Array",
-   "topics": []
+   "topics": [
+    "Array",
+    "Hash Table",
+    "Math",
+    "Counting"
+   ],
+   "topicsChecked": true
   },
   "count-of-matches-in-tournament": {
    "difficulty": "Easy",
@@ -834,7 +905,11 @@
     }
    ],
    "title": "Count of Matches in Tournament",
-   "topics": []
+   "topics": [
+    "Math",
+    "Simulation"
+   ],
+   "topicsChecked": true
   },
   "divisor-game": {
    "difficulty": "Easy",
@@ -874,7 +949,14 @@
     }
    ],
    "title": "Divisor Game",
-   "topics": []
+   "topics": [
+    "Math",
+    "Dynamic Programming",
+    "Brainteaser",
+    "Game Theory",
+    "Impartial Game"
+   ],
+   "topicsChecked": true
   },
   "fibonacci-number": {
    "difficulty": "Easy",
@@ -899,7 +981,13 @@
     }
    ],
    "title": "Fibonacci Number",
-   "topics": []
+   "topics": [
+    "Math",
+    "Dynamic Programming",
+    "Recursion",
+    "Memoization"
+   ],
+   "topicsChecked": true
   },
   "find-peak-element": {
    "difficulty": "Medium",
@@ -924,7 +1012,11 @@
     }
    ],
    "title": "Find Peak Element",
-   "topics": []
+   "topics": [
+    "Array",
+    "Binary Search"
+   ],
+   "topicsChecked": true
   },
   "find-pivot-index": {
    "difficulty": "Easy",
@@ -949,7 +1041,11 @@
     }
    ],
    "title": "Find Pivot Index",
-   "topics": []
+   "topics": [
+    "Array",
+    "Prefix Sum"
+   ],
+   "topicsChecked": true
   },
   "find-the-highest-altitude": {
    "difficulty": "Easy",
@@ -974,7 +1070,11 @@
     }
    ],
    "title": "Find the Highest Altitude",
-   "topics": []
+   "topics": [
+    "Array",
+    "Prefix Sum"
+   ],
+   "topicsChecked": true
   },
   "first-unique-character-in-a-string": {
    "difficulty": "Easy",
@@ -999,7 +1099,13 @@
     }
    ],
    "title": "First Unique Character in a String",
-   "topics": []
+   "topics": [
+    "Hash Table",
+    "String",
+    "Queue",
+    "Counting"
+   ],
+   "topicsChecked": true
   },
   "greatest-common-divisor-of-strings": {
    "difficulty": "Easy",
@@ -1039,7 +1145,13 @@
     }
    ],
    "title": "Greatest Common Divisor of Strings",
-   "topics": []
+   "topics": [
+    "Math",
+    "String",
+    "Euclidean Algorithm",
+    "Greatest Common Divisor"
+   ],
+   "topicsChecked": true
   },
   "insert-into-a-binary-search-tree": {
    "difficulty": "Medium",
@@ -1064,7 +1176,12 @@
     }
    ],
    "title": "Insert into a Binary Search Tree",
-   "topics": []
+   "topics": [
+    "Tree",
+    "Binary Search Tree",
+    "Binary Tree"
+   ],
+   "topicsChecked": true
   },
   "k-items-with-the-maximum-sum": {
    "difficulty": "Easy",
@@ -1104,7 +1221,11 @@
     }
    ],
    "title": "K Items With the Maximum Sum",
-   "topics": []
+   "topics": [
+    "Math",
+    "Greedy"
+   ],
+   "topicsChecked": true
   },
   "left-and-right-sum-differences": {
    "difficulty": "Easy",
@@ -1129,7 +1250,11 @@
     }
    ],
    "title": "Left and Right Sum Differences",
-   "topics": []
+   "topics": [
+    "Array",
+    "Prefix Sum"
+   ],
+   "topicsChecked": true
   },
   "longest-consecutive-sequence": {
    "difficulty": "Medium",
@@ -1169,7 +1294,12 @@
     }
    ],
    "title": "Longest Consecutive Sequence",
-   "topics": []
+   "topics": [
+    "Array",
+    "Hash Table",
+    "Union-Find"
+   ],
+   "topicsChecked": true
   },
   "longest-repeating-character-replacement": {
    "difficulty": "Medium",
@@ -1254,7 +1384,12 @@
     }
    ],
    "title": "Longest Repeating Character Replacement",
-   "topics": []
+   "topics": [
+    "Hash Table",
+    "String",
+    "Sliding Window"
+   ],
+   "topicsChecked": true
   },
   "majority-element": {
    "difficulty": "Easy",
@@ -1279,7 +1414,15 @@
     }
    ],
    "title": "Majority Element",
-   "topics": []
+   "topics": [
+    "Array",
+    "Hash Table",
+    "Divide and Conquer",
+    "Sorting",
+    "Counting",
+    "Boyer–Moore Majority Vote Algorithm"
+   ],
+   "topicsChecked": true
   },
   "maximum-absolute-sum-of-any-subarray": {
    "difficulty": "Medium",
@@ -1304,7 +1447,11 @@
     }
    ],
    "title": "Maximum Absolute Sum of Any Subarray",
-   "topics": []
+   "topics": [
+    "Array",
+    "Dynamic Programming"
+   ],
+   "topicsChecked": true
   },
   "maximum-nesting-depth-of-the-parentheses": {
    "difficulty": "Easy",
@@ -1359,7 +1506,12 @@
     }
    ],
    "title": "Maximum Nesting Depth of the Parentheses",
-   "topics": []
+   "topics": [
+    "String",
+    "Stack",
+    "Bracket Sequences"
+   ],
+   "topicsChecked": true
   },
   "maximum-subarray": {
    "difficulty": "Medium",
@@ -1384,7 +1536,12 @@
     }
    ],
    "title": "Maximum Subarray",
-   "topics": []
+   "topics": [
+    "Array",
+    "Divide and Conquer",
+    "Dynamic Programming"
+   ],
+   "topicsChecked": true
   },
   "merge-intervals": {
    "difficulty": "Medium",
@@ -1409,7 +1566,12 @@
     }
    ],
    "title": "Merge Intervals",
-   "topics": []
+   "topics": [
+    "Array",
+    "Sorting",
+    "Quicksort"
+   ],
+   "topicsChecked": true
   },
   "merge-sorted-array": {
    "difficulty": "Easy",
@@ -1449,7 +1611,12 @@
     }
    ],
    "title": "Merge Sorted Array",
-   "topics": []
+   "topics": [
+    "Array",
+    "Two Pointers",
+    "Sorting"
+   ],
+   "topicsChecked": true
   },
   "merge-strings-alternately": {
    "difficulty": "Easy",
@@ -1519,7 +1686,11 @@
     }
    ],
    "title": "Merge Strings Alternately",
-   "topics": []
+   "topics": [
+    "Two Pointers",
+    "String"
+   ],
+   "topicsChecked": true
   },
   "min-stack": {
    "difficulty": "Medium",
@@ -1544,7 +1715,11 @@
     }
    ],
    "title": "Min Stack",
-   "topics": []
+   "topics": [
+    "Stack",
+    "Design"
+   ],
+   "topicsChecked": true
   },
   "minimum-cuts-to-divide-a-circle": {
    "difficulty": "Easy",
@@ -1584,7 +1759,11 @@
     }
    ],
    "title": "Minimum Cuts to Divide a Circle",
-   "topics": []
+   "topics": [
+    "Math",
+    "Geometry"
+   ],
+   "topicsChecked": true
   },
   "minimum-lights-to-illuminate-a-road": {
    "difficulty": "Medium",
@@ -1609,7 +1788,11 @@
     }
    ],
    "title": "Minimum Lights to Illuminate a Road",
-   "topics": []
+   "topics": [
+    "Array",
+    "Prefix Sum"
+   ],
+   "topicsChecked": true
   },
   "minimum-number-of-arrows-to-burst-balloons": {
    "difficulty": "Medium",
@@ -1634,7 +1817,12 @@
     }
    ],
    "title": "Minimum Number of Arrows to Burst Balloons",
-   "topics": []
+   "topics": [
+    "Array",
+    "Greedy",
+    "Sorting"
+   ],
+   "topicsChecked": true
   },
   "move-zeroes": {
    "difficulty": "Easy",
@@ -1674,7 +1862,11 @@
     }
    ],
    "title": "Move Zeroes",
-   "topics": []
+   "topics": [
+    "Array",
+    "Two Pointers"
+   ],
+   "topicsChecked": true
   },
   "n-queens": {
    "difficulty": "Hard",
@@ -1714,7 +1906,12 @@
     }
    ],
    "title": "N-Queens",
-   "topics": []
+   "topics": [
+    "Array",
+    "Backtracking",
+    "Algorithm X"
+   ],
+   "topicsChecked": true
   },
   "nim-game": {
    "difficulty": "Easy",
@@ -1754,7 +1951,15 @@
     }
    ],
    "title": "Nim Game",
-   "topics": []
+   "topics": [
+    "Math",
+    "Brainteaser",
+    "Minimax",
+    "Game Theory",
+    "Nim Game",
+    "Impartial Game"
+   ],
+   "topicsChecked": true
   },
   "non-overlapping-intervals": {
    "difficulty": "Medium",
@@ -1779,7 +1984,13 @@
     }
    ],
    "title": "Non-overlapping Intervals",
-   "topics": []
+   "topics": [
+    "Array",
+    "Dynamic Programming",
+    "Greedy",
+    "Sorting"
+   ],
+   "topicsChecked": true
   },
   "palindrome-number": {
    "difficulty": "Easy",
@@ -1804,7 +2015,10 @@
     }
    ],
    "title": "Palindrome Number",
-   "topics": []
+   "topics": [
+    "Math"
+   ],
+   "topicsChecked": true
   },
   "peak-index-in-a-mountain-array": {
    "difficulty": "Medium",
@@ -1829,7 +2043,12 @@
     }
    ],
    "title": "Peak Index in a Mountain Array",
-   "topics": []
+   "topics": [
+    "Array",
+    "Binary Search",
+    "Ternary Search"
+   ],
+   "topicsChecked": true
   },
   "powx-n": {
    "difficulty": "Medium",
@@ -1854,7 +2073,11 @@
     }
    ],
    "title": "Pow(x, n)",
-   "topics": []
+   "topics": [
+    "Math",
+    "Recursion"
+   ],
+   "topicsChecked": true
   },
   "ransom-note": {
    "difficulty": "Easy",
@@ -1909,7 +2132,12 @@
     }
    ],
    "title": "Ransom Note",
-   "topics": []
+   "topics": [
+    "Hash Table",
+    "String",
+    "Counting"
+   ],
+   "topicsChecked": true
   },
   "remove-all-adjacent-duplicates-in-string": {
    "difficulty": "Easy",
@@ -1934,7 +2162,11 @@
     }
    ],
    "title": "Remove All Adjacent Duplicates In String",
-   "topics": []
+   "topics": [
+    "String",
+    "Stack"
+   ],
+   "topicsChecked": true
   },
   "reverse-string": {
    "difficulty": "Easy",
@@ -1959,7 +2191,11 @@
     }
    ],
    "title": "Reverse String",
-   "topics": []
+   "topics": [
+    "Two Pointers",
+    "String"
+   ],
+   "topicsChecked": true
   },
   "rotate-array": {
    "difficulty": "Medium",
@@ -1984,7 +2220,12 @@
     }
    ],
    "title": "Rotate Array",
-   "topics": []
+   "topics": [
+    "Array",
+    "Math",
+    "Two Pointers"
+   ],
+   "topicsChecked": true
   },
   "running-sum-of-1d-array": {
    "difficulty": "Easy",
@@ -2024,7 +2265,11 @@
     }
    ],
    "title": "Running Sum of 1d Array",
-   "topics": []
+   "topics": [
+    "Array",
+    "Prefix Sum"
+   ],
+   "topicsChecked": true
   },
   "search-a-2d-matrix": {
    "difficulty": "Medium",
@@ -2049,7 +2294,12 @@
     }
    ],
    "title": "Search a 2D Matrix",
-   "topics": []
+   "topics": [
+    "Array",
+    "Binary Search",
+    "Matrix"
+   ],
+   "topicsChecked": true
   },
   "search-in-a-binary-search-tree": {
    "difficulty": "Easy",
@@ -2074,7 +2324,12 @@
     }
    ],
    "title": "Search in a Binary Search Tree",
-   "topics": []
+   "topics": [
+    "Tree",
+    "Binary Search Tree",
+    "Binary Tree"
+   ],
+   "topicsChecked": true
   },
   "smallest-even-multiple": {
    "difficulty": "Easy",
@@ -2099,7 +2354,11 @@
     }
    ],
    "title": "Smallest Even Multiple",
-   "topics": []
+   "topics": [
+    "Math",
+    "Number Theory"
+   ],
+   "topicsChecked": true
   },
   "sort-an-array": {
    "difficulty": "Medium",
@@ -2124,7 +2383,17 @@
     }
    ],
    "title": "Sort an Array",
-   "topics": []
+   "topics": [
+    "Array",
+    "Divide and Conquer",
+    "Sorting",
+    "Heap (Priority Queue)",
+    "Merge Sort",
+    "Bucket Sort",
+    "Radix Sort",
+    "Counting Sort"
+   ],
+   "topicsChecked": true
   },
   "sort-colors": {
    "difficulty": "Medium",
@@ -2149,7 +2418,14 @@
     }
    ],
    "title": "Sort Colors",
-   "topics": []
+   "topics": [
+    "Array",
+    "Two Pointers",
+    "Sorting",
+    "Quicksort",
+    "Bubble Sort"
+   ],
+   "topicsChecked": true
   },
   "student-attendance-record-i": {
    "difficulty": "Easy",
@@ -2174,7 +2450,10 @@
     }
    ],
    "title": "Student Attendance Record I",
-   "topics": []
+   "topics": [
+    "String"
+   ],
+   "topicsChecked": true
   },
   "subarray-sum-equals-k": {
    "difficulty": "Medium",
@@ -2199,7 +2478,12 @@
     }
    ],
    "title": "Subarray Sum Equals K",
-   "topics": []
+   "topics": [
+    "Array",
+    "Hash Table",
+    "Prefix Sum"
+   ],
+   "topicsChecked": true
   },
   "two-sum": {
    "difficulty": "Easy",
@@ -2254,7 +2538,11 @@
     }
    ],
    "title": "Two Sum",
-   "topics": []
+   "topics": [
+    "Array",
+    "Hash Table"
+   ],
+   "topicsChecked": true
   },
   "valid-anagram": {
    "difficulty": "Easy",
@@ -2279,7 +2567,12 @@
     }
    ],
    "title": "Valid Anagram",
-   "topics": []
+   "topics": [
+    "Hash Table",
+    "String",
+    "Sorting"
+   ],
+   "topicsChecked": true
   },
   "valid-parentheses": {
    "difficulty": "Easy",
@@ -2304,7 +2597,12 @@
     }
    ],
    "title": "Valid Parentheses",
-   "topics": []
+   "topics": [
+    "String",
+    "Stack",
+    "Bracket Sequences"
+   ],
+   "topicsChecked": true
   },
   "valid-sudoku": {
    "difficulty": "Medium",
@@ -2329,7 +2627,12 @@
     }
    ],
    "title": "Valid Sudoku",
-   "topics": []
+   "topics": [
+    "Array",
+    "Hash Table",
+    "Matrix"
+   ],
+   "topicsChecked": true
   }
  }
 }

@@ -1,6 +1,7 @@
 # [682. Baseball Game](https://leetcode.com/problems/baseball-game/)
 
-**Difficulty:** Easy
+**Difficulty:** Easy  
+**Topics:** Array, Stack, Simulation
 
 ## Submissions
 

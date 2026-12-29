@@ -1,6 +1,7 @@
 # [912. Sort an Array](https://leetcode.com/problems/sort-an-array/)
 
-**Difficulty:** Medium
+**Difficulty:** Medium  
+**Topics:** Array, Divide and Conquer, Sorting, Heap (Priority Queue), Merge Sort, Bucket Sort, Radix Sort, Counting Sort
 
 ## Submissions
 
