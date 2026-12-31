@@ -2633,6 +2633,34 @@
     "Matrix"
    ],
    "topicsChecked": true
+  },
+  "can-place-flowers": {
+   "difficulty": "Easy",
+   "id": "605",
+   "slug": "can-place-flowers",
+   "solved": false,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2229066159",
+     "lang": "python3",
+     "memory": null,
+     "memoryPct": null,
+     "runtime": null,
+     "runtimePct": null,
+     "space": "O(1)",
+     "status": "Wrong Answer",
+     "time": "O(n)",
+     "ts": 1798741701846,
+     "tz": 330,
+     "updatedAt": 1798741713825
+    }
+   ],
+   "title": "Can Place Flowers",
+   "topics": [
+    "Array",
+    "Greedy"
+   ]
   }
  }
 }

@@ -1,0 +1,10 @@
+# [605. Can Place Flowers](https://leetcode.com/problems/can-place-flowers/)
+
+**Difficulty:** Easy  
+**Topics:** Array, Greedy
+
+## Submissions
+
+| Submitted | Result | Language | Time | Space | Runtime | Memory |
+|---|---|---|---|---|---|---|
+| 2026-12-31 23:58:21 +05:30 | Wrong Answer | python3 | O(n) (estimated) | O(1) (estimated) | – | – |
