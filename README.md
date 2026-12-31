@@ -3,7 +3,7 @@ There are some questions where the name of the question is correct but the numbe
 Therefore if you search by number check the code title. If you search by name you will get the right answer if it is there.
 
 <!-- leetcode-tracker:start -->
-**62 solved** · 39 easy · 22 medium · 1 hard
+**63 solved** · 40 easy · 22 medium · 1 hard
 
 | # | Problem | Difficulty | Time | Space | Last solved |
 |---|---|---|---|---|---|
@@ -43,6 +43,7 @@ Therefore if you search by number check the code title. If you search by name yo
 | 509 | [Fibonacci Number](problems/0509-fibonacci-number) | Easy | O(2ⁿ) (estimated) | O(n) (estimated) | 2026-12-17 11:37 |
 | 551 | [Student Attendance Record I](problems/0551-student-attendance-record-i) | Easy | O(n) (estimated) | O(1) (estimated) | 2026-12-11 12:10 |
 | 560 | [Subarray Sum Equals K](problems/0560-subarray-sum-equals-k) | Medium | O(n) (estimated) | O(1) (estimated) | 2026-12-14 13:19 |
+| 605 | [Can Place Flowers](problems/0605-can-place-flowers) | Easy | O(n) (estimated) | O(1) (estimated) | 2027-01-01 00:02 |
 | 682 | [Baseball Game](problems/0682-baseball-game) | Easy | O(n) (estimated) | O(n) (estimated) | 2026-12-16 12:36 |
 | 700 | [Search in a Binary Search Tree](problems/0700-search-in-a-binary-search-tree) | Easy | O(n) (estimated) | O(1) (estimated) | 2026-12-18 14:36 |
 | 701 | [Insert into a Binary Search Tree](problems/0701-insert-into-a-binary-search-tree) | Medium | O(n) (estimated) | O(h) (estimated) | 2026-12-18 14:05 |

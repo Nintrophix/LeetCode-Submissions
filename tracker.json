@@ -2638,7 +2638,7 @@
    "difficulty": "Easy",
    "id": "605",
    "slug": "can-place-flowers",
-   "solved": false,
+   "solved": true,
    "submissions": [
     {
      "cxSource": "estimate",
@@ -2684,6 +2684,21 @@
      "ts": 1798741928482,
      "tz": 330,
      "updatedAt": 1798741943379
+    },
+    {
+     "cxSource": "estimate",
+     "id": "2229067907",
+     "lang": "python3",
+     "memory": "20 MB",
+     "memoryPct": 5.688100000000013,
+     "runtime": "6 ms",
+     "runtimePct": 85.53290000000001,
+     "space": "O(1)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1798741954536,
+     "tz": 330,
+     "updatedAt": 1798741965880
     }
    ],
    "title": "Can Place Flowers",
