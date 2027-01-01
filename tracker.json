@@ -2706,6 +2706,34 @@
     "Array",
     "Greedy"
    ]
+  },
+  "reverse-vowels-of-a-string": {
+   "difficulty": "Easy",
+   "id": "345",
+   "slug": "reverse-vowels-of-a-string",
+   "solved": true,
+   "submissions": [
+    {
+     "cxSource": "estimate",
+     "id": "2229721925",
+     "lang": "python3",
+     "memory": "20.7 MB",
+     "memoryPct": 18.907099999999993,
+     "runtime": "8 ms",
+     "runtimePct": 79.02539999999999,
+     "space": "O(n)",
+     "status": "Accepted",
+     "time": "O(n)",
+     "ts": 1798827376211,
+     "tz": 330,
+     "updatedAt": 1798827379686
+    }
+   ],
+   "title": "Reverse Vowels of a String",
+   "topics": [
+    "Two Pointers",
+    "String"
+   ]
   }
  }
 }

@@ -3,7 +3,7 @@ There are some questions where the name of the question is correct but the numbe
 Therefore if you search by number check the code title. If you search by name you will get the right answer if it is there.
 
 <!-- leetcode-tracker:start -->
-**63 solved** · 40 easy · 22 medium · 1 hard
+**64 solved** · 41 easy · 22 medium · 1 hard
 
 | # | Problem | Difficulty | Time | Space | Last solved |
 |---|---|---|---|---|---|
@@ -35,6 +35,7 @@ Therefore if you search by number check the code title. If you search by name yo
 | 283 | [Move Zeroes](problems/0283-move-zeroes) | Easy | O(n) (estimated) | O(1) (estimated) | 2026-12-11 09:58 |
 | 292 | [Nim Game](problems/0292-nim-game) | Easy | O(1) (estimated) | O(1) (estimated) | 2026-12-11 09:58 |
 | 344 | [Reverse String](problems/0344-reverse-string) | Easy | O(n) (estimated) | O(1) (estimated) | 2026-12-11 11:55 |
+| 345 | [Reverse Vowels of a String](problems/0345-reverse-vowels-of-a-string) | Easy | O(n) (estimated) | O(n) (estimated) | 2027-01-01 23:46 |
 | 383 | [Ransom Note](problems/0383-ransom-note) | Easy | O(n) (estimated) | O(n) (estimated) | 2026-12-11 15:23 |
 | 387 | [First Unique Character in a String](problems/0387-first-unique-character-in-a-string) | Easy | O(n) (estimated) | O(n) (estimated) | 2026-12-11 12:22 |
 | 424 | [Longest Repeating Character Replacement](problems/0424-longest-repeating-character-replacement) | Medium | O(n) (estimated) | O(1) (estimated) | 2026-12-11 09:57 |
